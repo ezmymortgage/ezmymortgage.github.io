@@ -1,0 +1,15 @@
+title: Ezmy Mortgage Guides
+description: Guides to Dubai and UAE mortgages and Sharia-compliant Islamic home finance from Ezmy Mortgage, a Dubai mortgage broker comparing 20+ UAE banks.
+url: https://ezmymortgage.github.io
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+author: Ezmy Mortgage
+minima:
+  social_links:
+    - { platform: linkedin, user_url: "https://www.linkedin.com/company/145459102/" }
+    - { platform: facebook, user_url: "https://www.facebook.com/Ezmymortgage" }
+    - { platform: instagram, user_url: "https://www.instagram.com/ezmymortgage/" }
+    - { platform: youtube, user_url: "https://youtube.com/@ezmymortgage" }
+header_pages: []
