@@ -12,4 +12,5 @@ minima:
     - { platform: facebook, user_url: "https://www.facebook.com/Ezmymortgage" }
     - { platform: instagram, user_url: "https://www.instagram.com/ezmymortgage/" }
     - { platform: youtube, user_url: "https://youtube.com/@ezmymortgage" }
-header_pages: []
+header_pages:
+  - index.md
