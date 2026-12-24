@@ -7,6 +7,8 @@ permalink: /
 
 Plain-English guides from [Ezmy Mortgage](https://ezmymortgage.com/), a Dubai mortgage broker that compares home finance from 20+ UAE banks. Each guide links to the full article on our website.
 
+New to UAE mortgages? Start with [Dubai mortgage questions answered](/dubai-mortgage-questions/).
+
 ## Islamic Home Finance
 
 - [Islamic Home Finance for Non-Residents in the UAE: Options, Limits and Documents](/islamic-home-finance-non-residents-uae/)
